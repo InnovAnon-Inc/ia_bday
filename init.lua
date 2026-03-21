@@ -7,6 +7,7 @@ assert(ia_util ~= nil)
 local modname                    = minetest.get_current_modname() or "ia_bday"
 local storage                    = minetest.get_mod_storage()
 ia_bday                          = {}
+ia_bday.mod                      = 'ia'
 local modpath, S                 = ia_util.loadmod(modname)
 local log                        = ia_util.get_logger(modname)
 local assert                     = ia_util.get_assert(modname)
